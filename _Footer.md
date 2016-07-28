@@ -2,4 +2,4 @@ footer
 # Title
 ## content
 - items
-    -- second level
+    - second level
