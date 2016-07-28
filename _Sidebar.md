@@ -1,5 +1,5 @@
 # wiki Sidebar
 ## Item1
 - content
-  -- second level
+  - second level
 ## Item2
